@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "total_tests": 14,
+    "passed_tests": 12,
+    "failed_tests": 2,
+    "success_rate": 85.71428571428571,
+    "test_timestamp": "2025-11-30T07:32:40.110648"
+  },
+  "detailed_results": [
+    {
+      "test_name": "User Signup",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-11-30T07:32:32.737506"
+    },
+    {
+      "test_name": "User Login",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-11-30T07:32:33.004730"
+    },
+    {
+      "test_name": "Get Current User",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-11-30T07:32:33.052209"
+    },
+    {
+      "test_name": "Process Text",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-11-30T07:32:33.096324"
+    },
+    {
+      "test_name": "Text Processing Response Structure",
+      "success": true,
+      "details": "All required fields present",
+      "timestamp": "2025-11-30T07:32:33.096943"
+    },
+    {
+      "test_name": "Glossary Generation",
+      "success": true,
+      "details": "Found 8 difficult words",
+      "timestamp": "2025-11-30T07:32:33.096962"
+    },
+    {
+      "test_name": "Process PDF Upload",
+      "success": true,
+      "details": "Status: 400",
+      "timestamp": "2025-11-30T07:32:33.136257"
+    },
+    {
+      "test_name": "PDF Validation",
+      "success": false,
+      "details": "Should have rejected invalid PDF",
+      "timestamp": "2025-11-30T07:32:33.136915"
+    },
+    {
+      "test_name": "Get User Documents",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-11-30T07:32:33.185915"
+    },
+    {
+      "test_name": "Documents Response Structure",
+      "success": true,
+      "details": "Found 0 documents",
+      "timestamp": "2025-11-30T07:32:33.186627"
+    },
+    {
+      "test_name": "AI Chat",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-11-30T07:32:40.010977"
+    },
+    {
+      "test_name": "AI Chat Response Quality",
+      "success": true,
+      "details": "Received 178 character response",
+      "timestamp": "2025-11-30T07:32:40.011704"
+    },
+    {
+      "test_name": "Invalid Endpoint",
+      "success": true,
+      "details": "Status: 404",
+      "timestamp": "2025-11-30T07:32:40.072200"
+    },
+    {
+      "test_name": "Unauthorized Access",
+      "success": false,
+      "details": "Expected 401, got 403. Error: {'detail': 'Not authenticated'}",
+      "timestamp": "2025-11-30T07:32:40.109986"
+    }
+  ]
+}
