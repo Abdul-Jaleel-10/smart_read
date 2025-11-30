@@ -1,34 +1,102 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+/* Dyslexia-friendly font */
+.dyslexia-font {
+  font-family: 'OpenDyslexic', 'Comic Sans MS', cursive !important;
 }
 
-.App-link {
-    color: #61dafb;
+/* Focus mode */
+.focus-line {
+  opacity: 1;
+  transition: opacity 0.2s ease;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+.focus-line.dimmed {
+  opacity: 0.3;
+}
+
+/* Star icon for important sentences */
+.star-icon {
+  display: inline-block;
+  margin-left: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #fbbf24;
+  transition: transform 0.2s ease;
+}
+
+.star-icon:hover {
+  transform: scale(1.2);
+}
+
+.star-icon.starred {
+  color: #f59e0b;
+}
+
+/* Sentence hover effect */
+.sentence {
+  cursor: pointer;
+  padding: 2px 4px;
+  border-radius: 3px;
+  transition: background-color 0.2s ease;
+}
+
+.sentence:hover {
+  background-color: rgba(59, 130, 246, 0.1);
+}
+
+.sentence.starred {
+  background-color: rgba(251, 191, 36, 0.1);
+}
+
+/* Progress bar */
+.reading-progress {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 4px;
+  background-color: #e5e7eb;
+  z-index: 10;
+}
+
+.reading-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+  transition: width 0.3s ease;
+}
+
+/* Scrollable containers */
+.scrollable-content {
+  max-height: 400px;
+  overflow-y: auto;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.scrollable-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scrollable-content::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+.scrollable-content::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 4px;
+}
+
+.scrollable-content::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
 }
